@@ -19,5 +19,9 @@ class FourBasicOptTest(unittest.TestCase):
         four_opt = FourBasicOpt()
         self.assertEqual( four_opt.subtract( 100, -10), 110)
 
+    def test_divide_01(self):
+        four_opt = FourBasicOpt()
+        self.assertEqual( four_opt.divide( 100, 10), 10)
+
 if __name__ == '__main__':
     unittest.main()
