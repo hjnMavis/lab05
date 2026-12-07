@@ -10,3 +10,6 @@ class FourBasicOpt:
         if y == 0:
             return 0
         return x / y
+
+    def multiply(self, x, y):
+        return x * y
