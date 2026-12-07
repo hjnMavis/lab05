@@ -27,5 +27,13 @@ class FourBasicOptTest(unittest.TestCase):
         four_opt = FourBasicOpt()
         self.assertEqual( four_opt.divide( 100, 0), 0)
 
+    def test_multiply_02(self):
+        four_opt = FourBasicOpt()
+        self.assertEqual( four_opt.multiply( 100, 1), 100)
+
+    def test_multiply_01(self):
+        four_opt = FourBasicOpt()
+        self.assertEqual( four_opt.multiply( 100, 10), 1000)
+
 if __name__ == '__main__':
     unittest.main()
