@@ -1,0 +1,14 @@
+$ ./gradlew testDebugUnitTest
+kr.ac.khu.lab05.calculator.CalculatorTest > divide_decimal PASSED
+kr.ac.khu.lab05.calculator.CalculatorTest > subtract_01 PASSED
+kr.ac.khu.lab05.calculator.CalculatorTest > subtract_02 PASSED
+kr.ac.khu.lab05.calculator.CalculatorTest > format_integer_result_without_decimal_point PASSED
+kr.ac.khu.lab05.calculator.CalculatorTest > divide_01 PASSED
+kr.ac.khu.lab05.calculator.CalculatorTest > format_decimal_result PASSED
+kr.ac.khu.lab05.calculator.CalculatorTest > add_01 PASSED
+kr.ac.khu.lab05.calculator.CalculatorTest > add_02 PASSED
+kr.ac.khu.lab05.calculator.CalculatorTest > divide_by_zero_throws PASSED
+kr.ac.khu.lab05.calculator.CalculatorTest > multiply_01 PASSED
+kr.ac.khu.lab05.calculator.CalculatorTest > multiply_02 PASSED
+tests=11 failures=0 errors=0 skipped=0
+BUILD SUCCESSFUL
