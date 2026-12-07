@@ -11,5 +11,13 @@ class FourBasicOptTest(unittest.TestCase):
         four_opt = FourBasicOpt()
         self.assertEqual( four_opt.add( 100, -10), 90)
 
+    def test_subtract_01(self):
+        four_opt = FourBasicOpt()
+        self.assertEqual( four_opt.subtract( 100, 10), 90)
+
+    def test_subtract_02(self):
+        four_opt = FourBasicOpt()
+        self.assertEqual( four_opt.subtract( 100, -10), 110)
+
 if __name__ == '__main__':
     unittest.main()
