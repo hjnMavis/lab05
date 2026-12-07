@@ -1,0 +1,15 @@
+# test_FourBasicOpt.py
+import unittest
+from FourBasicOpt import FourBasicOpt
+
+class FourBasicOptTest(unittest.TestCase):
+    def test_add_01(self):
+        four_opt = FourBasicOpt()
+        self.assertEqual( four_opt.add( 100, 10), 110)
+
+    def test_add_02(self):
+        four_opt = FourBasicOpt()
+        self.assertEqual( four_opt.add( 100, -10), 90)
+
+if __name__ == '__main__':
+    unittest.main()
