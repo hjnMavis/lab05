@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">사칙연산 계산기</string>
+    <string name="title">사칙연산 계산기</string>
+    <string name="subtitle">실습과제05 · 두 수를 입력하고 연산을 고르세요</string>
+    <string name="label_first">첫 번째 수</string>
+    <string name="label_second">두 번째 수</string>
+    <string name="hint_number">숫자 입력</string>
+    <string name="op_add">+</string>
+    <string name="op_subtract">−</string>
+    <string name="op_multiply">×</string>
+    <string name="op_divide">÷</string>
+    <string name="clear">초기화</string>
+    <string name="result_label">결과</string>
+    <string name="result_placeholder">연산 버튼을 눌러 계산하세요</string>
+    <string name="error_empty">두 수를 모두 입력하세요</string>
+    <string name="error_invalid">올바른 숫자를 입력하세요</string>
+    <string name="error_divide_by_zero">0으로 나눌 수 없습니다</string>
+</resources>
